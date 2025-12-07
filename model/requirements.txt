@@ -1,0 +1,22 @@
+# Core Data Science
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+xgboost==2.1.1
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Utilities
+pyyaml==6.0.2   # For config.yaml
+joblib==1.4.2   # For saving/loading models
+
+# Optional (if working with Jupyter notebooks)
+jupyter==1.0.0
+notebook==7.2.2
+
+Flask==3.0.3
+joblib
+pandas
+scikit-learn
