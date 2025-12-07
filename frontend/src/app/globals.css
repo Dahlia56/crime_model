@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 84%; /* #D7D7D7 */
+    --foreground: 205 33% 23%; /* #273F4F */
+    
+    --card: 0 0% 94%;
+    --card-foreground: 205 33% 23%;
+    
+    --popover: 0 0% 94%;
+    --popover-foreground: 205 33% 23%;
+    
+    --primary: 19 99% 63%; /* #FE7743 */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 202 39% 44%; /* #447D9B - using as secondary */
+    --secondary-foreground: 0 0% 100%;
+    
+    --muted: 0 0% 90%;
+    --muted-foreground: 205 33% 35%;
+    
+    --accent: 202 39% 44%; /* #447D9B */
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 0 0% 78%;
+    --input: 0 0% 78%;
+    --ring: 19 99% 63%;
+    
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  .dark {
+    --background: 205 33% 15%;
+    --foreground: 0 0% 84%;
+    
+    --card: 205 33% 20%;
+    --card-foreground: 0 0% 84%;
+    
+    --popover: 205 33% 20%;
+    --popover-foreground: 0 0% 84%;
+    
+    --primary: 19 99% 63%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 202 39% 44%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --muted: 205 33% 25%;
+    --muted-foreground: 0 0% 70%;
+    
+    --accent: 202 39% 44%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 205 33% 30%;
+    --input: 205 33% 30%;
+    --ring: 19 99% 63%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+/* force map to have low z-index so dropdowns overlay it */
+.leaflet-container,
+.mapboxgl-map {
+  z-index: 1 !important;
+}
+
+/* dropdown menus should appear above everything */
+[data-radix-popper-content-wrapper] {
+  z-index: 9999 !important;
+}

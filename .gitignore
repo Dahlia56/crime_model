@@ -1,0 +1,142 @@
+# ------------------------------------------------------------------------------
+# Node modules
+node_modules/
+
+# NEXT.JS
+# ------------------------------------------------------------------------------
+.next/
+.next/**
+out/
+.next/static/
+.next/cache/
+next-env.d.ts
+.turbo/
+.json
+
+
+# PYTHON
+# ------------------------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.joblib
+*.h5
+*.sav
+
+# ------------------------------------------------------------------------------
+# ENVIRONMENTS
+# ------------------------------------------------------------------------------
+.env
+.env.local
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# ------------------------------------------------------------------------------
+# FASTAPI / BUILD / CACHE
+# ------------------------------------------------------------------------------
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+.cache/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+
+# ------------------------------------------------------------------------------
+# LOGS
+# ------------------------------------------------------------------------------
+*.log
+log/
+logs/
+
+# ------------------------------------------------------------------------------
+# JUPYTER / NOTEBOOKS
+# ------------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# ------------------------------------------------------------------------------
+# MODEL FILES (optional — if models should NOT be committed)
+# ------------------------------------------------------------------------------
+model.pkl
+model.joblib
+models/
+artifacts/
+
+# ------------------------------------------------------------------------------
+# OS / EDITOR FILES
+# ------------------------------------------------------------------------------
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# ------------------------------------------------------------------------------
+# DOCKER
+# ------------------------------------------------------------------------------
+docker-data/
+*.pid
+
+# ------------------------------------------------------------------------------
+# TEMP FILES
+# ------------------------------------------------------------------------------
+*.tmp
+*.temp
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+.genkit/*
+.env*
+
+# firebase
+firebase-debug.log
+firestore-debug.log
+*.csv
