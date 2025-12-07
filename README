@@ -1,0 +1,90 @@
+📊 CrimeVis SA — Crime Analysis, Visualization & Prediction Dashboard
+
+A full-stack web dashboard for analyzing crime patterns in Mpumalanga, South Africa.
+Built with Next.js, TypeScript, Leaflet, and a Python FastAPI machine-learning backend.
+
+🚀 Features
+📍 Interactive Crime Map
+
+Visualizes crime hotspots by station
+
+Dynamic heatmap & circle overlays
+
+Map updates automatically when filters change
+
+Built with Leaflet
+
+🎛️ Advanced Filtering
+
+Filter the crime dataset by:
+
+Year
+
+Category
+
+Police Station
+
+Filters update all components:
+
+Map
+
+Charts
+
+Predictions
+
+📉 Analytics & Charts
+
+Crime trend charts
+
+Year-by-year changes
+
+Category distribution
+
+Station-level patterns
+
+🤖 Machine Learning Predictions
+
+Powered by a FastAPI Python backend:
+
+Predicts crime risk (Low / Medium / High)
+
+Returns prediction score & classification
+
+Accepts user-selected filters for custom prediction
+
+🔥 Full CSV Dataset Integration
+
+Large CSV (crime_data.csv) parsed with papaparse
+
+Automatically cleaned & processed
+
+Fast client-side filtering + map rendering
+
+🧱 Tech Stack
+Frontend
+
+Next.js 15 (App Router)
+
+React
+
+TypeScript
+
+TailwindCSS
+
+shadcn/ui
+
+Leaflet
+
+Backend
+
+Python FastAPI
+
+scikit-learn
+
+pandas
+
+Uvicorn
+
+Dev Tools
+
+GitHub
